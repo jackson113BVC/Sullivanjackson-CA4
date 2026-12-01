@@ -7,13 +7,13 @@ const contactForm = document.querySelector("#contact-form");
 
 async function loadWeather() {
     refreshButton.disabled = true;
-    weatherStatus.textContent = "Getting the latest conditions...";
+    weatherStatus.textContent = "checking the latest conditions...";
 
     try {
         const response = await fetch(weatherUrl);
 
         if (!response.ok) {
-            throw new Error("Weather request failed");
+            throw new Error(" request failed");
         }
 
         const data = await response.json();
