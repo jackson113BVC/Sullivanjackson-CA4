@@ -1,5 +1,3 @@
-
-/* Basic page setup */
 * {
     box-sizing: border-box;
 }
@@ -22,7 +20,6 @@ input {
     font: inherit;
 }
 
-/* Header and navigation */
 .site-header {
     display: flex;
     justify-content: space-between;
@@ -37,21 +34,20 @@ input {
     color: #245b3b;
 }
 
-.nav {
+.site-header nav {
     display: flex;
     gap: 24px;
 }
 
-.nav a {
+.site-header nav a {
     color: #35483b;
     font-weight: bold;
 }
 
-.nav a:hover {
+.site-header nav a:hover {
     color: #6b9b54;
 }
 
-/* Main hero section */
 .hero {
     display: flex;
     justify-content: space-between;
@@ -109,7 +105,11 @@ input {
     background-color: #e5eee2;
 }
 
-/* Hero illustration */
+.button-dark {
+    background-color: #367449;
+    color: #ffffff;
+}
+
 .hero-art {
     position: relative;
     width: 380px;
@@ -179,7 +179,6 @@ input {
     border-radius: 50%;
 }
 
-/* General section styles */
 .section {
     padding: 65px 8%;
 }
@@ -196,7 +195,6 @@ input {
     margin-bottom: 10px;
 }
 
-/* Trail cards */
 .trail-grid {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -245,13 +243,17 @@ input {
     font-weight: bold;
 }
 
-/* Weather section */
 .weather-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
     padding: 55px 8%;
     background-color: #e5eee2;
 }
 
 .weather-panel {
+    width: 100%;
     max-width: 650px;
     margin: auto;
     padding: 30px;
@@ -276,7 +278,11 @@ input {
     color: #59685d;
 }
 
-/* Contact form */
+#refresh-weather:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
 .contact-section {
     padding: 65px 8%;
 }
@@ -308,7 +314,7 @@ input {
     border-color: #367449;
 }
 
-.error-message {
+.field-error {
     display: block;
     color: #b52b2b;
     font-size: 14px;
@@ -319,7 +325,6 @@ input {
     font-weight: bold;
 }
 
-/* Footer */
 .site-footer {
     padding: 25px 8%;
     text-align: center;
@@ -327,7 +332,10 @@ input {
     color: #ffffff;
 }
 
-/* Tablet layout */
+.site-footer a {
+    text-decoration: underline;
+}
+
 @media (max-width: 760px) {
     .hero {
         flex-direction: column;
@@ -347,15 +355,19 @@ input {
         flex-direction: column;
         gap: 15px;
     }
+
+    .weather-section {
+        flex-direction: column;
+        text-align: center;
+    }
 }
 
-/* Mobile layout */
 @media (max-width: 420px) {
     .hero h1 {
         font-size: 34px;
     }
 
-    .nav {
+    .site-header nav {
         gap: 12px;
         flex-wrap: wrap;
         justify-content: center;
