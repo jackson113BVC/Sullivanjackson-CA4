@@ -71,7 +71,7 @@ contactForm.addEventListener("submit", function(event) {
     const formMessage = document.querySelector("#form-message");
 
     if (validateForm()) {
-        formMessage.textContent = "Your details passed validation. This demonstration does not send the form.";
+        formMessage.textContent = "Your details passed validation. This is a demonstration and does not send the form.";
         contactForm.reset();
     } else {
         formMessage.textContent = "Please correct the highlighted fields.";
