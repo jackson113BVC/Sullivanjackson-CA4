@@ -1,46 +1,32 @@
-* {
-    box-sizing: border-box;
-}
 
 body {
     margin: 0;
     font-family: Arial, sans-serif;
-    color: #26352d;
     background-color: #f7f8f4;
-    line-height: 1.6;
+    color: #26352d;
 }
 
 a {
-    color: inherit;
     text-decoration: none;
-}
-
-button,
-input {
-    font: inherit;
+    color: inherit;
 }
 
 .site-header {
+    background-color: white;
+    padding: 20px;
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 18px 8%;
-    background-color: #ffffff;
 }
 
 .brand {
+    color: #245b3b;
     font-size: 22px;
     font-weight: bold;
-    color: #245b3b;
-}
-
-.site-header nav {
-    display: flex;
-    gap: 24px;
 }
 
 .site-header nav a {
-    color: #35483b;
+    margin-left: 15px;
     font-weight: bold;
 }
 
@@ -49,13 +35,12 @@ input {
 }
 
 .hero {
+    background-color: #e5eee2;
+    padding: 50px 8%;
     display: flex;
     justify-content: space-between;
     align-items: center;
-    gap: 40px;
-    padding: 70px 8%;
-    background-color: #e5eee2;
-    min-height: 430px;
+    gap: 30px;
 }
 
 .hero-content {
@@ -65,29 +50,22 @@ input {
 .eyebrow {
     color: #47794b;
     font-weight: bold;
-    text-transform: uppercase;
-    letter-spacing: 2px;
 }
 
 .hero h1 {
-    font-size: 48px;
-    line-height: 1.15;
-    margin: 15px 0;
     color: #23452f;
+    font-size: 40px;
 }
 
 .hero p {
     font-size: 18px;
-    margin-bottom: 25px;
 }
 
 .button {
     display: inline-block;
-    padding: 12px 24px;
-    border-radius: 5px;
     background-color: #367449;
     color: white;
-    font-weight: bold;
+    padding: 10px 20px;
     border: none;
     cursor: pointer;
 }
@@ -97,27 +75,16 @@ input {
 }
 
 .button-light {
-    background-color: #ffffff;
+    background-color: white;
     color: #245b3b;
-}
-
-.button-light:hover {
-    background-color: #e5eee2;
-}
-
-.button-dark {
-    background-color: #367449;
-    color: #ffffff;
 }
 
 .hero-art {
     position: relative;
     width: 380px;
     height: 260px;
-    flex-shrink: 0;
-    overflow: hidden;
-    border-radius: 12px;
     background-color: #b9d5c0;
+    overflow: hidden;
 }
 
 .sun {
@@ -175,103 +142,91 @@ input {
     width: 65px;
     height: 130px;
     background-color: #d7c49a;
-    transform: rotate(20deg);
     border-radius: 50%;
+    transform: rotate(20deg);
 }
 
 .section {
-    padding: 65px 8%;
+    padding: 50px 8%;
 }
 
 .section-heading {
     text-align: center;
     max-width: 650px;
-    margin: 0 auto 35px;
+    margin: auto auto 30px;
 }
 
 .section-heading h2 {
     color: #245b3b;
-    font-size: 32px;
-    margin-bottom: 10px;
 }
 
 .trail-grid {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    gap: 25px;
+    gap: 20px;
 }
 
 .trail-card {
-    overflow: hidden;
-    background-color: #ffffff;
-    border-radius: 10px;
-    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+    background-color: white;
+    border: 1px solid #ccc;
 }
 
 .card-art {
-    height: 160px;
+    height: 150px;
 }
 
 .forest-art {
-    background: linear-gradient(#a9cbb1, #47765b);
+    background-color: #739b83;
 }
 
 .mountain-art {
-    background: linear-gradient(#c4d9e1, #547b80);
+    background-color: #8eafb5;
 }
 
 .lake-art {
-    background: linear-gradient(#b8d9e5, #427d91);
+    background-color: #80b5c4;
 }
 
 .card-copy {
-    padding: 20px;
+    padding: 15px;
 }
 
 .card-copy h3 {
     color: #245b3b;
-    margin-top: 0;
 }
 
 .tag {
-    display: inline-block;
-    padding: 4px 10px;
-    border-radius: 20px;
-    background-color: #e5eee2;
     color: #367449;
-    font-size: 13px;
     font-weight: bold;
+    font-size: 13px;
 }
 
 .weather-section {
+    background-color: #e5eee2;
+    padding: 40px 8%;
     display: flex;
     justify-content: space-between;
     align-items: center;
-    gap: 30px;
-    padding: 55px 8%;
-    background-color: #e5eee2;
+    gap: 20px;
 }
 
 .weather-panel {
+    background-color: white;
+    padding: 20px;
     width: 100%;
-    max-width: 650px;
-    margin: auto;
-    padding: 30px;
+    max-width: 600px;
     text-align: center;
-    background-color: #ffffff;
-    border-radius: 10px;
 }
 
 .weather-label {
-    color: #47794b;
     font-weight: bold;
+    color: #47794b;
 }
 
 #temperature {
-    font-size: 42px;
+    font-size: 40px;
     font-weight: bold;
     color: #245b3b;
-    margin: 10px 0;
 }
 
 #weather-status {
@@ -279,12 +234,7 @@ input {
 }
 
 #refresh-weather:disabled {
-    opacity: 0.6;
-    cursor: not-allowed;
-}
-
-.contact-section {
-    padding: 65px 8%;
+    opacity: 0.5;
 }
 
 #contact-form {
@@ -293,43 +243,34 @@ input {
 }
 
 .form-row {
-    margin-bottom: 18px;
+    margin-bottom: 15px;
 }
 
 .form-row label {
     display: block;
-    margin-bottom: 6px;
     font-weight: bold;
 }
 
 .form-row input {
     width: 100%;
-    padding: 12px;
-    border: 1px solid #b8c5ba;
-    border-radius: 5px;
-}
-
-.form-row input:focus {
-    outline: 2px solid #6b9b54;
-    border-color: #367449;
+    padding: 10px;
+    border: 1px solid #aaa;
 }
 
 .field-error {
     display: block;
-    color: #b52b2b;
-    font-size: 14px;
+    color: red;
 }
 
 #form-message {
-    margin-top: 15px;
     font-weight: bold;
 }
 
 .site-footer {
-    padding: 25px 8%;
-    text-align: center;
     background-color: #23452f;
-    color: #ffffff;
+    color: white;
+    text-align: center;
+    padding: 20px;
 }
 
 .site-footer a {
@@ -337,52 +278,44 @@ input {
 }
 
 @media (max-width: 760px) {
+    .site-header {
+        flex-direction: column;
+    }
+
     .hero {
         flex-direction: column;
         text-align: center;
     }
 
     .hero-art {
-        width: 100%;
         max-width: 380px;
-    }
-
-    .trail-grid {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
-    .site-header {
-        flex-direction: column;
-        gap: 15px;
+        width: 100%;
     }
 
     .weather-section {
         flex-direction: column;
         text-align: center;
     }
+
+    .trail-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
 }
 
 @media (max-width: 420px) {
     .hero h1 {
-        font-size: 34px;
+        font-size: 32px;
     }
 
     .site-header nav {
-        gap: 12px;
-        flex-wrap: wrap;
-        justify-content: center;
+        margin-top: 15px;
     }
 
     .trail-grid {
         grid-template-columns: 1fr;
     }
 
-    .section,
-    .contact-section {
-        padding: 40px 6%;
-    }
-
-    .weather-panel {
-        padding: 20px;
+    .section {
+        padding: 35px 6%;
     }
 }
